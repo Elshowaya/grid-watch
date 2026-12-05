@@ -1,6 +1,6 @@
-# Grid Watch digest (2026-12-04)
+# Grid Watch digest (2026-12-05)
 
-Snapshot 2026-11-20_1839; PG&E edit dates {'gna_sub': '2026-10-29', 'df_sub': '2026-10-29', 'gna_circ': '2026-10-29', 'df_circ': '2026-10-29', 'pending': '2026-10-29', 'known': '2026-11-06', 'feeders': '2026-11-06'}
+Snapshot 2026-12-05_0758; PG&E edit dates {'gna_sub': '2026-10-29', 'df_sub': '2026-10-29', 'gna_circ': '2026-10-29', 'df_circ': '2026-10-29', 'pending': '2026-10-29', 'known': '2026-11-06', 'feeders': '2026-12-04'}
 
 Feeders scored 2687; tiers {'PERSISTENT': 481, 'OPEN': 1322, 'TIGHT': 620, 'CONSTRAINED_NOW': 232, 'EMERGING': 32}; changes since last snapshot 0
 
@@ -25,4 +25,13 @@ Feeders scored 2687; tiers {'PERSISTENT': 481, 'OPEN': 1322, 'TIGHT': 620, 'CONS
 - VINEYARD 2110 (Mission): PERSISTENT, 2027 headroom -6.2 MW, 2 requests
 
 ## Biggest forecast deterioration
-- needs 2 snapshots
+- OAKLAND C 1109: -1.57 -> -1.57 MW
+- OAKLAND C 1115: 3.26 -> 3.26 MW
+- OAKLAND C 1116: 1.37 -> 1.37 MW
+- OAKLAND C 1133: 1.21 -> 1.21 MW
+- CLAYTON 1103: 5.62 -> 5.62 MW
+- CLAYTON 1104: 1.97 -> 1.97 MW
+- CLAYTON 2211: 5.09 -> 5.09 MW
+- CLAYTON 2212: 5.09 -> 5.09 MW
+- CLAYTON 2213: 5.44 -> 5.44 MW
+- CLAYTON 2214: 5.09 -> 5.09 MW
