@@ -1,6 +1,6 @@
-# Grid Watch digest (2026-12-09)
+# Grid Watch digest (2026-12-10)
 
-Snapshot 2026-12-05_0758; PG&E edit dates {'gna_sub': '2026-10-29', 'df_sub': '2026-10-29', 'gna_circ': '2026-10-29', 'df_circ': '2026-10-29', 'pending': '2026-10-29', 'known': '2026-11-06', 'feeders': '2026-12-04'}
+Snapshot 2026-12-10_0316; PG&E edit dates {'gna_sub': '2026-10-29', 'df_sub': '2026-10-29', 'gna_circ': '2026-10-29', 'df_circ': '2026-10-29', 'pending': '2026-10-29', 'known': '2026-11-06', 'feeders': '2026-12-09'}
 
 Feeders scored 2687; tiers {'PERSISTENT': 481, 'OPEN': 1322, 'TIGHT': 620, 'CONSTRAINED_NOW': 232, 'EMERGING': 32}; changes since last snapshot 0
 
