@@ -1,4 +1,4 @@
-# Grid Watch digest (2026-12-10)
+# Grid Watch digest (2026-12-11)
 
 Snapshot 2026-12-10_2259; PG&E edit dates {'gna_sub': '2026-12-10', 'df_sub': '2026-12-10', 'gna_circ': '2026-12-10', 'df_circ': '2026-12-10', 'pending': '2026-12-10', 'known': '2026-12-10', 'feeders': '2026-12-10'}
 
